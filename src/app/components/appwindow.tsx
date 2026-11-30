@@ -7,12 +7,14 @@ import { Projects, Contact } from "../functions/appwindowfunctions";
 import { Experience } from "./experience";
 import { About } from "./about";
 import { AppIcon } from "./appicon";
+import { Resume } from "../functions/appwindowfunctions";
 
 const APPS = {
     About: About,
     Experience: Experience,
     Projects: Projects,
     Contact: Contact,
+    Resume: Resume,
 };
 
 export type AppName = keyof typeof APPS;

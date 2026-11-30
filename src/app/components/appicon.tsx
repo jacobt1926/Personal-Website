@@ -1,6 +1,7 @@
 import type { AppName } from "./appwindow";
 import Image from "next/image";
 import contactIcon from "../../images/contact.jpg";
+import resumeIcon from "../../images/resume icon.png"
 
 const ICON_COLORS = {
     Projects: "#3b82f6",
@@ -20,6 +21,19 @@ export function AppIcon({
             <Image
                 className="app-icon rounded-[27%] object-cover"
                 src={contactIcon}
+                width={size}
+                height={size}
+                alt=""
+                aria-hidden="true"
+            />
+        );
+    }
+
+    if (appName === "Resume") {
+        return(
+            <Image 
+                className="resume icon"
+                src={resumeIcon}
                 width={size}
                 height={size}
                 alt=""

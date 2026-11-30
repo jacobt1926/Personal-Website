@@ -162,10 +162,20 @@ main.desktop-shell {
   overflow: hidden;
   padding: 0;
 }
-
 .app-page-scroll {
   height: 100%;
 }
+
+
+
+.contact {
+  scrollbar-width: none;
+}
+
+.about {
+  scrollbar-width: none;
+}
+
 
 .app-scroll-area {
   overflow-y: auto;
@@ -235,7 +245,7 @@ main.desktop-shell {
 }
 
 /* Embedded developer-tool surface; scoped to the Experience app. */
-.career { background: #0d1117; color: #e6edf3; font-size: 13px; line-height: 1.65; overflow-x: hidden; }
+.career { background: #0d1117; color: #e6edf3; font-size: 13px; line-height: 1.65; overflow-x: hidden; scrollbar-width: none;  }
 .career-header { padding: 22px 24px 18px; border-bottom: 1px solid #30363d; }
 .career-repo-line { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
 .career-eyebrow, .career-panel-label { font: 10px/1.6 var(--font-geist-mono), monospace; letter-spacing: .12em; color: #9198a1; }

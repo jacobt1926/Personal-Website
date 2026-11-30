@@ -16,6 +16,20 @@ export function Projects() {
 }
 
 
+export function Resume() {
+    return (
+        <div className="resume-page h-full w-full">
+            <iframe
+                src="/Jacob_Thole_Resume.pdf"
+                title="Jacob Thole resume"
+                className="h-full w-full"
+            />
+        </div>
+    )
+}
+
+
+
 export function Contact() {
     const contactMethods = [
         {
@@ -49,7 +63,7 @@ export function Contact() {
     ];
 
     return (
-        <div className="app-page-scroll app-scroll-area bg-[#f3f3f3] px-5 py-6 text-[#1f1f1f] sm:px-8 sm:py-8">
+        <div className="contact app-page-scroll app-scroll-area bg-[#f3f3f3] px-5 py-6 text-[#1f1f1f] sm:px-8 sm:py-8">
             <div className="mx-auto max-w-2xl">
                 <header className="mb-7 border-b border-[#dedede] pb-6">
                     <p className="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#0878d1]">

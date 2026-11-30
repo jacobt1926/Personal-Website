@@ -22,6 +22,7 @@ export default function Home() {
     { appName: "Experience" },
     { appName: "About" },
     { appName: "Contact"},
+    { appName: "Resume"},
   ];
 
   

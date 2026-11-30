@@ -16,7 +16,7 @@ const work = [
 export function About() {
     return (
         <div
-            className="app-page-scroll app-scroll-area @container bg-[#142221] p-[clamp(1.25rem,4vw,2.75rem)] text-[#f0f7f3] [scrollbar-color:#55716d_#142221] focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-[#a7e8cd]"
+            className="about app-page-scroll app-scroll-area @container bg-[#142221] p-[clamp(1.25rem,4vw,2.75rem)] text-[#f0f7f3] [scrollbar-color:#55716d_#142221] focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-[#a7e8cd]"
             role="region"
             aria-label="About Jacob Thole"
             tabIndex={0}
