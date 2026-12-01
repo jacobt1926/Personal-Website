@@ -18,7 +18,7 @@ export function Projects() {
 
 export function Resume() {
     return (
-        <div className="resume-page h-full w-full">
+        <div className="resume-page">
             <iframe
                 src="/Jacob_Thole_Resume.pdf"
                 title="Jacob Thole resume"

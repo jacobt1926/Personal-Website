@@ -161,11 +161,17 @@ main.desktop-shell {
   min-height: 0;
   overflow: hidden;
   padding: 0;
+  scrollbar-width: none;
 }
 .app-page-scroll {
   height: 100%;
 }
 
+.resume-page {
+  height: 100%;
+  width: 100%;
+  scrollbar-width: none;
+}
 
 
 .contact {
@@ -180,8 +186,14 @@ main.desktop-shell {
 .app-scroll-area {
   overflow-y: auto;
   overscroll-behavior: contain;
-  scrollbar-color: rgb(100 116 139 / 40%) transparent;
-  scrollbar-width: thin;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.app-scroll-area::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 @media (max-width: 700px) {
