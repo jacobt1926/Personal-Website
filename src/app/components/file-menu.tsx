@@ -5,7 +5,7 @@ export function FileMenu() {
             <ul>
                 <li>Operating System: TholeOS</li>
                 <li>CPU: 86% usage</li>
-                <li><a href="/Jacob_Thole_Resume.pdf">Download Resume</a></li>
+                <li><a href="/Jacob_Thole_Resume.pdf" target="_blank">Download Resume</a></li>
             </ul>
         </div>
     )

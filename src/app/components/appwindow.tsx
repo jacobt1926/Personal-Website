@@ -9,6 +9,7 @@ import { About } from "./about";
 import { AppIcon } from "./appicon";
 import { Resume } from "../functions/appwindowfunctions";
 
+
 const APPS = {
     About: About,
     Experience: Experience,
@@ -27,7 +28,7 @@ export function AppWindow({appName, onClose}: {appName: AppName; onClose: () => 
     return(
         <Draggable nodeRef={nodeRef} bounds="parent" handle=".window-titlebar">
             <div ref={nodeRef} className="app-window">
-                <div className="window-titlebar">
+                <div className={`window-titlebar window-titlebar--${appName.toLowerCase()}`}>
                     <div className="window-title">
                         <AppIcon appName={appName} size={18} />
                         <span>{appName === "Experience" ? "career.git — Commit History" : appName}</span>

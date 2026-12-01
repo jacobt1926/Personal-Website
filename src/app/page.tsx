@@ -7,10 +7,13 @@ import { AppWindow } from "./components/appwindow";
 import { useState } from "react";
 import type { AppName } from "./components/appwindow";
 import { Header } from "./components/header";
+import { useDragSelect } from "./hooks/useDragSelect";
 
 
 export default function Home() {
   const [openApps, setOpenApps] = useState<AppName[]>([]);
+
+  const { containerRef, handleMouseDown, selectedIds, SelectionBox } = useDragSelect();
 
   function openApp(appName: AppName) {
     setOpenApps((current) =>
@@ -31,14 +34,15 @@ export default function Home() {
   return(
     <main className="desktop-shell">
       <Header />
-      <div className="desktop">
+      <div className="desktop relative select-none w-full h-screen" ref={containerRef} onMouseDown={handleMouseDown}>
+        <SelectionBox />
         <ul className="desktop-icon-list">
           {appNames.map((icon) => (
-            <DesktopIcon
-              key={icon.appName}
-              appName={icon.appName}
-              onOpen={() => openApp(icon.appName)}
-            />
+              <DesktopIcon
+                key={icon.appName}
+                appName={icon.appName}
+                onOpen={() => openApp(icon.appName)}
+              />
           ))}
         </ul>
         {openApps.map((appName) => (

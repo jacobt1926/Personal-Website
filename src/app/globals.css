@@ -253,8 +253,34 @@ main.desktop-shell {
   padding: 0 10px 0 14px;
   border-bottom: 1px solid rgb(0 0 0 / 8%);
   background: #f3f3f3;
+  color: #171717;
   cursor: grab;
   user-select: none;
+}
+
+.window-titlebar--about {
+  border-bottom-color: #39544d;
+  background: #142221;
+  color: #f0f7f3;
+}
+
+.window-titlebar--experience {
+  border-bottom-color: #30363d;
+  background: #0d1117;
+  color: #e6edf3;
+}
+
+.window-titlebar--contact {
+  border-bottom-color: #c9ddec;
+  background: #eaf3fa;
+  color: #17324a;
+}
+
+.window-titlebar--projects,
+.window-titlebar--resume {
+  border-bottom-color: #d8d8d8;
+  background: #f3f3f3;
+  color: #171717;
 }
 
 .window-title {
@@ -267,6 +293,37 @@ main.desktop-shell {
 
 .window-title .app-icon {
   filter: none;
+}
+
+.window-titlebar--about .app-icon,
+.window-titlebar--experience .app-icon {
+  filter: drop-shadow(0 1px 2px rgb(0 0 0 / 25%));
+}
+
+.close-app-window {
+  display: grid;
+  width: 34px;
+  height: 30px;
+  place-items: center;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.close-app-window:hover,
+.close-app-window:focus-visible {
+  background: rgb(127 127 127 / 16%);
+  outline: none;
+}
+
+.window-titlebar--about .close-app-window:hover,
+.window-titlebar--about .close-app-window:focus-visible,
+.window-titlebar--experience .close-app-window:hover,
+.window-titlebar--experience .close-app-window:focus-visible {
+  background: rgb(255 255 255 / 12%);
 }
 
 .window-titlebar:active {
