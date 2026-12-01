@@ -6,6 +6,7 @@ import type { DesktopApp } from "./components/desktopicons";
 import { AppWindow } from "./components/appwindow";
 import { useState } from "react";
 import type { AppName } from "./components/appwindow";
+import { Header } from "./components/header";
 
 
 export default function Home() {
@@ -29,6 +30,7 @@ export default function Home() {
 
   return(
     <main className="desktop-shell">
+      <Header />
       <div className="desktop">
         <ul className="desktop-icon-list">
           {appNames.map((icon) => (

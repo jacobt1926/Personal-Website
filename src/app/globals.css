@@ -39,7 +39,7 @@
 
 main.desktop-shell {
   display: grid;
-  grid-template-rows: 1fr auto;
+  grid-template-rows: 42px minmax(0, 1fr) auto;
   height: 100dvh;
   width: 100vw;
   overflow: hidden;
@@ -50,6 +50,123 @@ main.desktop-shell {
   background-attachment: fixed;
   min-height: 100vh;
   margin: 0;
+}
+
+.desktop-menubar {
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 0;
+  padding: 0 22px;
+  border-bottom: 1px solid rgb(255 255 255 / 12%);
+  background: rgb(18 22 29 / 62%);
+  color: #f5f7fb;
+  font-size: 13px;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.desktop-menubar__items {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.desktop-menubar__items button {
+  min-height: 30px;
+  padding: 0 11px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: default;
+}
+
+.desktop-menubar__items button:hover,
+.desktop-menubar__items button:focus-visible {
+  border-color: rgb(255 255 255 / 12%);
+  background: rgb(255 255 255 / 10%);
+  outline: none;
+}
+
+.desktop-menubar__file-control,
+.desktop-menubar__help-control {
+  position: relative;
+}
+
+.menu-box {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 10;
+  width: max-content;
+  min-width: 240px;
+  padding: 14px;
+  border: 1px solid rgb(255 255 255 / 16%);
+  border-radius: 8px;
+  background: rgb(28 32 39 / 94%);
+  color: #f5f7fb;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 35%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+
+
+.menu-box h2 {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.menu-box ul {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 12px;
+}
+
+.menu-box li {
+  display: block;
+  border-radius: 5px;
+  padding: 7px 8px;
+}
+
+.menu-box a {
+  display: block;
+  margin: -7px -8px;
+  border-radius: 5px;
+  padding: 7px 8px;
+  color: #a7e8cd;
+  text-decoration: none;
+}
+
+.menu-box a:hover,
+.menu-box a:focus-visible {
+  background: rgb(255 255 255 / 10%);
+  outline: none;
+}
+
+.desktop-menubar__status {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: rgb(245 247 251 / 82%);
+  font-size: 11px;
+}
+
+.desktop-menubar__status svg {
+  width: 17px;
+  height: 17px;
+  color: #f5f7fb;
 }
 
 .desktop {
@@ -92,6 +209,7 @@ main.desktop-shell {
   text-shadow: 0 1px 3px rgb(0 0 0 / 70%);
   cursor: default;
 }
+
 
 .desktop-icon-button:hover,
 .desktop-icon-button:focus-visible {
@@ -205,6 +323,10 @@ main.desktop-shell {
     min-height: 320px;
   }
 }
+
+
+
+
 
 .footer {
   width: 100%;
