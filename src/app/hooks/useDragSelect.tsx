@@ -18,6 +18,7 @@ export function useDragSelect() {
 
   const handleMouseDown = useCallback((e: React.MouseEvent) => {
     if (e.button !== 0 || !containerRef.current) return;
+    if (e.target !== containerRef.current) return;
 
     const rect = containerRef.current.getBoundingClientRect();
     const x = e.clientX - rect.left;
